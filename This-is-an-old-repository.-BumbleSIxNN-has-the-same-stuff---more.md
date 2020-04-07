@@ -1,0 +1,1 @@
+This repository has the same data and code as the repository BumbleSIxNN as of April 6th 2020.I made that repository as a copy of this one becuase I couldn't access that repository from my aching old computer. (I tried). I plan to work from that repository going forward.
